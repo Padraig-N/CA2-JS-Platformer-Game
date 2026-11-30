@@ -13,7 +13,7 @@ class PowerUp extends GameObject
         this.directionTime = 1;
         this.elapsedTime=0;
         this.direction = -1;
-        this.originalWidth = w;
+        this.originalWidth = w; 
         this.originalX = x;
     }
     

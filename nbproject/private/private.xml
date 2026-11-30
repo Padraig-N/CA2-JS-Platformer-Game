@@ -3,44 +3,28 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/player.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/engine/game.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/engine/renderer.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/engine/resources.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/resources/images/player/Santa.png</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/PlayerUI.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/level.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/platform.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/enemy.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/engine/gameobject.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/menu.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/resources/images/Background/bg-1.png</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/resources/images/Ground/platform-float.png</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/engine/horizontalTileRenderer.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/PlayerAnimations.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/engine/physics.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/resources/images/player/Run/Run%20(7).png</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/resources/images/player/Idle/Idle%20(1).png</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/resources/images/player/Idle/Idle%20(2).png</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/engine/Animation.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/projectile.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/PowerUp.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/collectible.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/resources/images/powerUp/needle.png</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/engine/camera.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/engine/confiner.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/Checkpoint.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/resources/images/enemy/robot.png</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/resources/images/Ground/floor-1.png</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/resources/images/Ground/ledge.png</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/resources/images/Ground/pillar.png</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/resources/images/Ground/stair.png</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/Decorations.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/healthBar.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/enemy2.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/game/EnemyAnimations.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/js/engine/Animator.js</file>
-            <file>file:/C:/xampp/htdocs/CA2%20Game/resources/images/Ground/cube.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/PlayerUI.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/PowerUp.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/level.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Ground/floor-1.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Ground/cube.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Ground/pillar.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/engine/resources.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Ground/ledge.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Ground/floor-2.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/Decorations.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/Checkpoint.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/PlayerAnimations.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/collectible.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/engine/camera.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/engine/gameobject.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/engine/horizontalTileRenderer.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/engine/game.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/player.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Decorations/window1.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Decorations/chamber.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Decorations/chest.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/engine/renderer.js</file>
         </group>
     </open-files>
 </project-private>

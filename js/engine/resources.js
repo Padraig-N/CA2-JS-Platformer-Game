@@ -9,6 +9,7 @@ const Images = {
   powerUp: new Image(),
   //ground tiles
   tile: new Image(),
+  tile2: new Image(),
   stair: new Image(),
   platform: new Image(),
   pillar: new Image(),
@@ -16,8 +17,18 @@ const Images = {
   enemyProjectile: new Image(),
   checkpoint: new Image()
   
-  // The Image instance for the enemy.
 };
+
+//decorations
+const Decorations = {
+    chamber: new Image(),
+    window1: new Image(),
+    window2: new Image(),
+    window3: new Image(),
+    door: new Image(),
+    pc: new Image(),
+    chest: new Image()
+  };
 
 // Create an AudioFiles object to hold the file paths of the audio resources.
 const AudioFiles = {
@@ -30,6 +41,7 @@ const AudioFiles = {
 Images.player.src = './resources/images/player/player.png'; // Update the image path
 //ground tiles
 Images.tile.src = './resources/images/Ground/floor-1.png';
+Images.tile2.src = './resources/images/Ground/floor-2.png';
 Images.stair.src = './resources/images/Ground/stair.png';
 Images.platform.src = './resources/images/Ground/platform-float.png';
 Images.pillar.src = './resources/images/Ground/pillar.png';
@@ -44,5 +56,15 @@ Images.enemyProjectile.src = './resources/images/enemy/laser-bullet.png';
 Images.collectible.src = "./resources/images/collectible/star.png";
 Images.powerUp.src = "./resources/images/powerUp/needle.png";
 Images.checkpoint.src = "./resources/images/Loli.png";
+
+//decorations
+Decorations.chamber.src = "./resources/images/Decorations/chamber.png";
+Decorations.window1.src = "./resources/images/Decorations/window1.png";
+Decorations.window2.src = "./resources/images/Decorations/window2.png";
+Decorations.window3.src = "./resources/images/Decorations/window3.png";
+Decorations.door.src = "./resources/images/Decorations/door.png";
+Decorations.pc.src = "./resources/images/Decorations/pc.png";
+Decorations.chest.src = "./resources/images/Decorations/chest.png";
+
 // Export the Images and AudioFiles objects so they can be imported and used in other modules.
-export { Images, AudioFiles };
+export { Images, AudioFiles, Decorations };

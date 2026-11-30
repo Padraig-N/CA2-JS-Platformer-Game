@@ -24,7 +24,7 @@ class Renderer extends Component {
   // The draw method handles rendering the game object on the canvas.
   draw(ctx) {
     // If an image is provided and it has finished loading, draw the image.
-    if (this.image && this.image.complete) {
+    if (this.image && this.image.complete && this.image.naturalWidth > 0) {
       // Get the position and dimensions of the game object.
       const x = this.gameObject.x;
       const y = this.gameObject.y;
