@@ -1,0 +1,48 @@
+// Create an Images object to hold the Image instances for the player and the enemy.
+const Images = {
+  player: new Image(), // The Image instance for the player.
+  enemy: new Image(),
+  enemy2: new Image(),
+  background: new Image(),
+  window: new Image(),
+  collectible: new Image(),
+  powerUp: new Image(),
+  //ground tiles
+  tile: new Image(),
+  stair: new Image(),
+  platform: new Image(),
+  pillar: new Image(),
+  
+  enemyProjectile: new Image(),
+  checkpoint: new Image()
+  
+  // The Image instance for the enemy.
+};
+
+// Create an AudioFiles object to hold the file paths of the audio resources.
+const AudioFiles = {
+  shoot: new Audio('./resources/Audio/laser.mp3'), // The file path of the jump sound.
+  collect: new Audio('./resources/audio/pickup.mp3'), // The file path of the collect sound.
+  // Add more audio file paths as needed
+};
+
+// Set the source of the player image.
+Images.player.src = './resources/images/player/player.png'; // Update the image path
+//ground tiles
+Images.tile.src = './resources/images/Ground/floor-1.png';
+Images.stair.src = './resources/images/Ground/stair.png';
+Images.platform.src = './resources/images/Ground/platform-float.png';
+Images.pillar.src = './resources/images/Ground/pillar.png';
+
+
+Images.background.src = './resources/images/Background/bg-1.png';
+Images.window.src = './resources/images/Background/window.png';
+// Set the source of the enemy image.
+Images.enemy.src = './resources/images/enemy/robot.png'; // Update the image path
+Images.enemy2.src = './resources/images/enemy/enemy2.png';
+Images.enemyProjectile.src = './resources/images/enemy/laser-bullet.png';
+Images.collectible.src = "./resources/images/collectible/star.png";
+Images.powerUp.src = "./resources/images/powerUp/needle.png";
+Images.checkpoint.src = "./resources/images/Loli.png";
+// Export the Images and AudioFiles objects so they can be imported and used in other modules.
+export { Images, AudioFiles };
