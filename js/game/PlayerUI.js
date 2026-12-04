@@ -7,14 +7,14 @@ class PlayerUI extends GameObject
     {
         super(x,y);
         
-        this.uiComponent = new UI("Score 0;", x, y);
+        this.uiComponent = new UI("Score 0/6;", x, y);
         this.addComponent(this.uiComponent);
     }
     
     update(deltaTime)
     {
         const player = this.game.gameObjects.filter((obj) => obj.tag =="player")[0];
-        let str = "Score: " + player.score ;
+        let str = "Score: " + player.score +"/6" ;
         this.uiComponent.setText(str);
         super.update(deltaTime);
     }

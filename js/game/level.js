@@ -101,9 +101,10 @@ class Level extends Game
         
         let collectibles = [
             new Collectible(50, this.canvas.height-80, 30,30, 'yellow', Images.collectible),
-            new Collectible(700, this.canvas.height-80, 30,30, 'yellow', Images.collectible),
+            new Collectible(2100, this.canvas.height-590, 30,30, 'yellow', Images.collectible),
             new Collectible(950, this.canvas.height-440, 30,30, 'yellow', Images.collectible),
-            new Collectible(2800, this.canvas.height-80, 30,30, 'yellow', Images.collectible)   
+            new Collectible(2800, this.canvas.height-80, 30,30, 'yellow', Images.collectible),   
+            //new Platform(1850, canvasHeight-550, 800, 32, 'green', Images.tile),
         ];
         for(const c of collectibles)
         {

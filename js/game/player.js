@@ -3,6 +3,7 @@ import Renderer from "../engine/renderer.js";
 import Physics from "../engine/physics.js";
 import Input from "../engine/input.js";
 import GameOver from './GameOver.js';
+import Win from './Win.js';
 import ParticleSystem from "../engine/particleSystem.js"
 import Projectile from "./projectile.js"
 import {Images, AudioFiles} from "../engine/resources.js"
@@ -226,7 +227,7 @@ class Player extends GameObject
             if(physics.isColliding(c.getComponent(Physics)))
             {
                 AudioFiles.collect.play();
-                this.score +=10;
+                this.score +=1;
                 this.emitParticles(c);
                 this.game.removeGameObject(c);
             }
@@ -281,6 +282,13 @@ class Player extends GameObject
             this.hit();
             this.y=this.lastCheckpoint.y;
             this.x=this.lastCheckpoint.x;
+        }
+        
+        //win condition
+        if(this.score >= 6 && this.x >=4100)
+        {
+            this.game.stop();
+            new Win(this.game.canvas.id).start();
         }
     }
     
