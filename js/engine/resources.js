@@ -47,7 +47,7 @@ Images.platform.src = './resources/images/Ground/platform-float.png';
 Images.pillar.src = './resources/images/Ground/pillar.png';
 
 
-Images.background.src = './resources/images/Background/bg-1.png';
+Images.background.src = './resources/images/Background/background.png';
 Images.window.src = './resources/images/Background/window.png';
 // Set the source of the enemy image.
 Images.enemy.src = './resources/images/enemy/robot.png'; // Update the image path

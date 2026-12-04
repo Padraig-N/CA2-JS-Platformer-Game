@@ -2,6 +2,7 @@ import Game from "../engine/game.js"
 import Confiner from "../engine/confiner.js"
 import Player from "./player.js"
 import Platform from "./platform.js"
+import Background from "./background.js"
 import Enemy from "./enemy.js"
 import Enemy2 from "./enemy2.js"
 import Collectible from "./collectible.js"
@@ -17,11 +18,34 @@ class Level extends Game
 {
     constructor(canvas)
     {
+        
         super(canvas);
           let canvasHeight = this.canvas.height;
-      
-        //this.player = new Player(10, canvasHeight-200, Images.player, canvasHeight);
-        this.player = new Player(2300, canvasHeight-650, Images.player, canvasHeight);
+          
+        let backgrounds = [
+            new Background(0,0,this.canvas.width,this.canvas.height,'black',Images.background,false),
+            new Background(0,canvasHeight-1787,this.canvas.width,this.canvas.height,'black',Images.background,false),
+            new Background(1202, canvasHeight-894,this.canvas.width,this.canvas.height,'black',Images.background,false),
+            new Background(1202, canvasHeight-1787,this.canvas.width,this.canvas.height,'black',Images.background,false),
+            new Background(2405, canvasHeight-1787,this.canvas.width,this.canvas.height,'black',Images.background,false),
+            new Background(2405, canvasHeight-894,this.canvas.width,this.canvas.height,'black',Images.background,false),
+            new Background(3720, canvasHeight-894,this.canvas.width,this.canvas.height,'black',Images.background,false),
+            new Background(3720, canvasHeight-1787,this.canvas.width,this.canvas.height,'black',Images.background,false),
+            new Background(5035, canvasHeight-894,this.canvas.width,this.canvas.height,'black',Images.background,false),
+            
+              
+              
+              
+              
+        ];
+          
+          for(const b of backgrounds)
+        {
+            this.addGameObject(b);
+        }
+        
+        this.player = new Player(10, canvasHeight-200, Images.player, canvasHeight);
+        //this.player = new Player(3700, canvasHeight-650, Images.player, canvasHeight);
         this.camera.target = this.player;
         this.camera.confiner= new Confiner(0, -650, 7000, canvasHeight+650);
         this.camera.minY=0;

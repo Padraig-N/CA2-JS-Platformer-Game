@@ -11,15 +11,7 @@ class Renderer extends Component {
     this.height = height; // Initialize the height.
     this.image = image; // Initialize the image.
   }
-  
-  //repeats background image tile
-  //add background relative camera
-  //make sure is first game object rendered
-  drawBackground(ctx,image)
-  {
-    ctx.fillStyle = ctx.createPattern(image,'repeat');
-    ctx.fillRect(0,0,ctx.canvas.width,ctx.canvas.height);
-  }
+ 
 
   // The draw method handles rendering the game object on the canvas.
   draw(ctx) {
