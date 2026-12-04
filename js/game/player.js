@@ -2,6 +2,7 @@ import GameObject from "../engine/gameobject.js";
 import Renderer from "../engine/renderer.js";
 import Physics from "../engine/physics.js";
 import Input from "../engine/input.js";
+import GameOver from './GameOver.js';
 import ParticleSystem from "../engine/particleSystem.js"
 import Projectile from "./projectile.js"
 import {Images, AudioFiles} from "../engine/resources.js"
@@ -59,7 +60,7 @@ class Player extends GameObject
         this.jumpForce = 270;
         this.jumpTime = 1;
         this.jumpTimer = 0;
-        this.health = 100;
+        this.health = 30;
         this.healthbar = null;
         this.coolDownTimer = 0.5;
         this.coolDownValue = 0.5;
@@ -112,15 +113,14 @@ class Player extends GameObject
         {
             this.die();
         }
+        this.x = this.lastCheckpoint.x;
+        this.y = this.lastCheckpoint.y;
     }
     die()
     {
-        this.x = this.lastCheckpoint.x;
-        this.y = this.lastCheckpoint.y;
-        this.health = 100;
-        this.updateHealthBar(this.health);
-        
-        
+
+        this.game.stop();
+        new GameOver(this.game.canvas.id).start();   
     }
     update(deltaTime)
     {
@@ -278,7 +278,9 @@ class Player extends GameObject
         super.update(deltaTime);
         if(this.y > this.groundLevel)
         {
-            this.die();
+            this.hit();
+            this.y=this.lastCheckpoint.y;
+            this.x=this.lastCheckpoint.x;
         }
     }
     

@@ -41,10 +41,11 @@ class Button extends GameObject
         if(mouseX > this.x && mouseX < this.x + width &&
                 mouseY > this.y && mouseY < this.y + this.height)
         {
-            if(this.text == "Start")
+            if(this.text == "Start" || this.text=="Restart")
             {
                 document.removeEventListener('click', this.boundClick, false);
                 //document.('click', this.click.bind(this), false);
+                this.game.stop();
                 const level = new Level(this.game.canvas.id);
                 level.start();
             }

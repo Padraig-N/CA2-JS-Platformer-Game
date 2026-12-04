@@ -2,7 +2,7 @@ import GameObject from "../engine/gameobject.js"
 
 class HealthBar extends GameObject
 {
-    constructor(x, y, w, h, maxHealth,relative, color = 'yellow')
+    constructor(x, y, w, h, maxHealth,relative, color = 'red')
     {
         super(x, y);
         this.width = w;

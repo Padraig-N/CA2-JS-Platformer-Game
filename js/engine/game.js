@@ -47,9 +47,14 @@ hide(event) {
     }
 }
   // This method starts the game loop.
-  start() {
+  start() 
+  {
     this.isRunning = true;
     requestAnimationFrame((timestamp) => this.gameLoop(timestamp));
+  }
+  stop()
+  {
+      this.isRunning=false;
   }
 
   // The main game loop, which is called once per frame.
@@ -72,8 +77,12 @@ hide(event) {
     // Draw the game objects on the canvas.
     this.draw();
 
-    // Request the next animation frame, which will call this method again.
-    requestAnimationFrame((timestamp) => this.gameLoop(timestamp));
+    if(this.isRunning)
+    {
+        // Request the next animation frame, which will call this method again.
+        requestAnimationFrame((timestamp) => this.gameLoop(timestamp));
+    }
+    
   }
     // This method resizes the canvas to fill the window, with a small margin.
     resizeCanvas() {
