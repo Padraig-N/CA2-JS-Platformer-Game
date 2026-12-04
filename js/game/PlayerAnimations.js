@@ -22,4 +22,12 @@ for(let i = 0; i < 5; i++)
     playerKick.push(img);
 }
 
-export {playerRun, playerIdle, playerKick};
+let playerJump = [];
+for(let i = 0; i < 6; i++)
+{
+    let img = new Image();
+    img.src = "./resources/images/player/Jump/Jump ("+ (i+1)+").png";
+    playerJump.push(img);
+}
+
+export {playerRun, playerIdle, playerKick, playerJump};

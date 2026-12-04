@@ -9,7 +9,7 @@ import Projectile from "./projectile.js"
 import {Images, AudioFiles} from "../engine/resources.js"
 import Animator from "../engine/Animator.js"
 import Animation from "../engine/Animation.js"
-import {playerRun, playerIdle, playerKick} from "./PlayerAnimations.js"
+import {playerRun, playerIdle, playerKick, playerJump} from "./PlayerAnimations.js"
 class Player extends GameObject
 {
     constructor(x, y, img, gl)
@@ -25,9 +25,11 @@ class Player extends GameObject
         let walk = new Animation('blue', 35, 50, playerRun, 11);
         let idle = new Animation('blue', 35, 50, playerIdle, 16);
         let kick = new Animation('blue', 35, 50, playerKick, 16);
+        let jump = new Animation('blue', 35, 50, playerJump, 8);
         this.animator.addAnimation("walk", walk);
         this.animator.addAnimation("idle", idle);
         this.animator.addAnimation("kick", kick);
+        this.animator.addAnimation("jump", jump);
         this.animator.setAnimation("idle");
         this.renderer = this.animator;
         
@@ -134,7 +136,7 @@ class Player extends GameObject
             this.direction=1;
             this.facing='left';
             
-            if(!this.isAttacking)
+            if(!this.isAttacking && !this.isJumping)
             {
                 this.animator.setAnimation("walk");
             }
@@ -146,7 +148,7 @@ class Player extends GameObject
             this.direction=-1;
             this.facing='right';
             
-            if(!this.isAttacking)
+            if(!this.isAttacking && !this.isJumping)
             {
                 this.animator.setAnimation("walk");
             }
@@ -154,7 +156,7 @@ class Player extends GameObject
         }
         else
         {
-            if(!this.isAttacking)
+            if(!this.isAttacking && !this.isJumping)
             {
                 this.animator.setAnimation("idle");
             }
@@ -164,6 +166,10 @@ class Player extends GameObject
         if(input.isKeyDown('Space') && this.isOnPlatform)
         {
             this.startJump();
+
+            this.animator.setAnimation("jump");
+ 
+            
         }
         if(input.isKeyDown('Enter'))
         {
@@ -285,7 +291,7 @@ class Player extends GameObject
         }
         
         //win condition
-        if(this.score >= 6 && this.x >=4100)
+        if(this.score == 6 && this.x >=4400)
         {
             this.game.stop();
             new Win(this.game.canvas.id).start();

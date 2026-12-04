@@ -13,6 +13,7 @@ const Images = {
   stair: new Image(),
   platform: new Image(),
   pillar: new Image(),
+  cube: new Image(),
   
   enemyProjectile: new Image(),
   checkpoint: new Image()
@@ -27,7 +28,9 @@ const Decorations = {
     window3: new Image(),
     door: new Image(),
     pc: new Image(),
-    chest: new Image()
+    chest: new Image(),
+    locker: new Image()
+    
   };
 
 // Create an AudioFiles object to hold the file paths of the audio resources.
@@ -45,6 +48,7 @@ Images.tile2.src = './resources/images/Ground/floor-2.png';
 Images.stair.src = './resources/images/Ground/stair.png';
 Images.platform.src = './resources/images/Ground/platform-float.png';
 Images.pillar.src = './resources/images/Ground/pillar.png';
+Images.cube.src = './resources/images/Ground/cube.png';
 
 
 Images.background.src = './resources/images/Background/background.png';
@@ -65,6 +69,7 @@ Decorations.window3.src = "./resources/images/Decorations/window3.png";
 Decorations.door.src = "./resources/images/Decorations/door.png";
 Decorations.pc.src = "./resources/images/Decorations/pc.png";
 Decorations.chest.src = "./resources/images/Decorations/chest.png";
+Decorations.locker.src = "./resources/images/Decorations/locker.png";
 
 // Export the Images and AudioFiles objects so they can be imported and used in other modules.
 export { Images, AudioFiles, Decorations };

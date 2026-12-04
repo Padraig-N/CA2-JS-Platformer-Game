@@ -32,6 +32,7 @@ class Level extends Game
             new Background(3720, canvasHeight-894,this.canvas.width,this.canvas.height,'black',Images.background,false),
             new Background(3720, canvasHeight-1787,this.canvas.width,this.canvas.height,'black',Images.background,false),
             new Background(5035, canvasHeight-894,this.canvas.width,this.canvas.height,'black',Images.background,false),
+            new Background(5035, canvasHeight-1787,this.canvas.width,this.canvas.height,'black',Images.background,false),
             
               
               
@@ -44,8 +45,8 @@ class Level extends Game
             this.addGameObject(b);
         }
         
-        this.player = new Player(10, canvasHeight-200, Images.player, canvasHeight);
-        //this.player = new Player(900, canvasHeight-400, Images.player, canvasHeight);
+        //this.player = new Player(10, canvasHeight-200, Images.player, canvasHeight);
+        this.player = new Player(3300, canvasHeight-400, Images.player, canvasHeight);
         this.camera.target = this.player;
         this.camera.confiner= new Confiner(0, -650, 7000, canvasHeight+650);
         this.camera.minY=0;
@@ -63,6 +64,8 @@ class Level extends Game
             new Platform(1700, canvasHeight-500, 150, 32, 'green', Images.platform,false),
             new Platform(1500, canvasHeight-170, 150, 32, 'green', Images.platform,false),
             new Platform(1500, canvasHeight-400, 150, 32, 'green', Images.platform,false),
+            new Platform(2300, canvasHeight-700, 150, 32, 'green', Images.platform,false),
+            //
             new Platform(1850, canvasHeight-550, 800, 32, 'green', Images.tile),
             //pillars
             new Platform(2660, canvasHeight-480, 25, 110, 'green', Images.pillar,false),
@@ -71,9 +74,11 @@ class Level extends Game
             new Platform(3000, canvasHeight-170, 25, 110, 'green', Images.pillar,false),
             new Platform(2800, canvasHeight-50, 25, 110, 'green', Images.pillar,false),
             //
+            new Platform(2700, canvasHeight-750, 700, 32, 'green', Images.tile),
             new Platform(750, canvasHeight-400, 500, 32, 'green', Images.tile2),
             new Platform(3300, canvasHeight-170, 500, 32, 'green', Images.tile2),
-            new Platform(3900, canvasHeight-220, 500, 32, 'green', Images.tile2),
+            new Platform(3950, canvasHeight-160, 80, 80, 'green', Images.cube),
+            new Platform(4200, canvasHeight-220, 500, 32, 'green', Images.tile2),
         ];
         
         for(const p of platforms)
@@ -82,16 +87,26 @@ class Level extends Game
         }
         
         let decorations = [
-            new Decoration(4100, this.canvas.height-510, 200, 290, Decorations.chamber),
-            new Decoration(4040, this.canvas.height-300, 50, 70, Decorations.pc),
+            new Decoration(4450, this.canvas.height-510, 200, 290, Decorations.chamber),
+            new Decoration(3700, this.canvas.height-800, 400, 90, Decorations.window2),
+            new Decoration(4390, this.canvas.height-300, 50, 70, Decorations.pc),
             new Decoration(90, this.canvas.height-600, 300, 90, Decorations.window1),
             new Decoration(760, this.canvas.height-520, 150, 120, Decorations.door),
+            new Decoration(900, this.canvas.height-800, 400, 90, Decorations.window2),
+            new Decoration(1100, this.canvas.height-470, 40, 70, Decorations.locker),
+            new Decoration(1140, this.canvas.height-470, 40, 70, Decorations.locker),
             new Decoration(2150, this.canvas.height-900, 400, 90, Decorations.window2),
             new Decoration(1890, this.canvas.height-590, 40, 40, Decorations.chest),
             new Decoration(1945, this.canvas.height-590, 40, 40, Decorations.chest),
             new Decoration(2000, this.canvas.height-590, 40, 40, Decorations.chest),
             new Decoration(1920, this.canvas.height-630, 40, 40, Decorations.chest),
             new Decoration(1980, this.canvas.height-630, 40, 40, Decorations.chest),
+            new Decoration(2500, this.canvas.height-620, 40, 70, Decorations.locker),
+            new Decoration(2540, this.canvas.height-620, 40, 70, Decorations.locker),
+            new Decoration(2580, this.canvas.height-620, 40, 70, Decorations.locker),
+            
+            new Decoration(2750, this.canvas.height-870, 150, 120, Decorations.door),
+            new Decoration(3200, this.canvas.height-870, 150, 120, Decorations.door),
         ];
         for(const d of decorations)
         {
@@ -104,7 +119,10 @@ class Level extends Game
             new Collectible(2100, this.canvas.height-590, 30,30, 'yellow', Images.collectible),
             new Collectible(950, this.canvas.height-440, 30,30, 'yellow', Images.collectible),
             new Collectible(2800, this.canvas.height-80, 30,30, 'yellow', Images.collectible),   
-            //new Platform(1850, canvasHeight-550, 800, 32, 'green', Images.tile),
+            new Collectible(3050, this.canvas.height-790, 30,30, 'yellow', Images.collectible),
+            new Collectible(3975, this.canvas.height-200, 30,30, 'yellow', Images.collectible),   
+            
+            
         ];
         for(const c of collectibles)
         {
@@ -137,6 +155,9 @@ class Level extends Game
             //new Enemy(660, canvasHeight-90, 48, 64, 'red', Images.enemy, 100),
             //new Enemy2(1880, canvasHeight-660, 48, 64, 'red', Images.enemy2, 100),
             new Enemy2(760, canvasHeight-400, 48, 64, 'red', Images.enemy2, 100),
+            new Enemy2(2750, canvasHeight-820, 48, 64, 'red', Images.enemy2, 100),
+            new Enemy(3200, canvasHeight-820, 48, 64, 'red', Images.enemy, 100),
+            
            
             
             
