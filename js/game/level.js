@@ -78,7 +78,9 @@ class Level extends Game
             new Platform(750, canvasHeight-400, 500, 32, 'green', Images.tile2),
             new Platform(3300, canvasHeight-170, 500, 32, 'green', Images.tile2),
             new Platform(3950, canvasHeight-160, 80, 80, 'green', Images.cube),
-            new Platform(4200, canvasHeight-220, 500, 32, 'green', Images.tile2),
+            new Platform(4150, canvasHeight-220, 80, 80, 'green', Images.cube),
+            new Platform(4350, canvasHeight-280, 80, 80, 'green', Images.cube),
+            new Platform(4600, canvasHeight-290, 500, 32, 'green', Images.tile2),
         ];
         
         for(const p of platforms)
@@ -87,9 +89,11 @@ class Level extends Game
         }
         
         let decorations = [
-            new Decoration(4450, this.canvas.height-510, 200, 290, Decorations.chamber),
+            //new Decoration(4450, this.canvas.height-510, 200, 290, Decorations.chamber),
+           //new Decoration(4390, this.canvas.height-300, 50, 70, Decorations.pc),
+            new Decoration(4850, this.canvas.height-580, 200, 290, Decorations.chamber),
             new Decoration(3700, this.canvas.height-800, 400, 90, Decorations.window2),
-            new Decoration(4390, this.canvas.height-300, 50, 70, Decorations.pc),
+            new Decoration(4790, this.canvas.height-360, 50, 70, Decorations.pc),
             new Decoration(90, this.canvas.height-600, 300, 90, Decorations.window1),
             new Decoration(760, this.canvas.height-520, 150, 120, Decorations.door),
             new Decoration(900, this.canvas.height-800, 400, 90, Decorations.window2),
@@ -115,12 +119,12 @@ class Level extends Game
         }
         
         let collectibles = [
-            new Collectible(50, this.canvas.height-80, 30,30, 'yellow', Images.collectible),
-            new Collectible(2100, this.canvas.height-590, 30,30, 'yellow', Images.collectible),
-            new Collectible(950, this.canvas.height-440, 30,30, 'yellow', Images.collectible),
-            new Collectible(2800, this.canvas.height-80, 30,30, 'yellow', Images.collectible),   
-            new Collectible(3050, this.canvas.height-790, 30,30, 'yellow', Images.collectible),
-            new Collectible(3975, this.canvas.height-200, 30,30, 'yellow', Images.collectible),   
+            new Collectible(50, this.canvas.height-80, 60,60, 'yellow', Images.collectible),
+            new Collectible(2100, this.canvas.height-590, 60,60, 'yellow', Images.collectible),
+            new Collectible(950, this.canvas.height-440, 60,60, 'yellow', Images.collectible),
+            new Collectible(2785, this.canvas.height-95, 60,60, 'yellow', Images.collectible),   
+            new Collectible(3050, this.canvas.height-790, 60,60, 'yellow', Images.collectible),
+            new Collectible(3960, this.canvas.height-200, 60,60, 'yellow', Images.collectible),   
             
             
         ];
@@ -131,7 +135,7 @@ class Level extends Game
         }
         
         let powerUps = [
-            new PowerUp(600, this.canvas.height-80, 30,30, 'yellow', Images.powerUp)   
+            new PowerUp(1750, this.canvas.height-100, 30,30, 'yellow', Images.powerUp)   
         ];
         for(const p of powerUps)
         {
@@ -157,6 +161,7 @@ class Level extends Game
             new Enemy2(760, canvasHeight-400, 48, 64, 'red', Images.enemy2, 100),
             new Enemy2(2750, canvasHeight-820, 48, 64, 'red', Images.enemy2, 100),
             new Enemy(3200, canvasHeight-820, 48, 64, 'red', Images.enemy, 100),
+            new Enemy2(3500, canvasHeight-300, 48, 64, 'red', Images.enemy2, 100),
             
            
             
@@ -175,7 +180,7 @@ class Level extends Game
         this.addGameObject(playerHealthBar);
         this.player.setHealthBar(playerHealthBar);
         this.addGameObject(this.player);
-        this.playerUI = new PlayerUI(this.canvas.width-100,10);
+        this.playerUI = new PlayerUI(this.canvas.width-250,10);
         this.addGameObject(this.playerUI);
         this.addGameObject(new Button(this.canvas.width/2-50, 10, 100, 30,'blue','Pause'))
     }

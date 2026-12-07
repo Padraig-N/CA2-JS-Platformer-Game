@@ -291,7 +291,7 @@ class Player extends GameObject
         }
         
         //win condition
-        if(this.score == 6 && this.x >=4400)
+        if(this.score == 6 && this.x >=4790)
         {
             this.game.stop();
             new Win(this.game.canvas.id).start();
