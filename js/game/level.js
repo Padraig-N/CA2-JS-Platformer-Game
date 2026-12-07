@@ -45,8 +45,8 @@ class Level extends Game
             this.addGameObject(b);
         }
         
-        this.player = new Player(10, canvasHeight-200, Images.player, canvasHeight);
-        //this.player = new Player(3200, canvasHeight-400, Images.player, canvasHeight);
+        //this.player = new Player(10, canvasHeight-200, Images.player, canvasHeight);
+        this.player = new Player(1950, canvasHeight-400, Images.player, canvasHeight);
         this.camera.target = this.player;
         this.camera.confiner= new Confiner(0, -650, 7000, canvasHeight+650);
         this.camera.minY=0;
@@ -144,7 +144,8 @@ class Level extends Game
         
         
          let checkpoints = [
-            new Checkpoint(1315, this.canvas.height-90, 40,50, 'gold', Images.checkpoint)   
+            new Checkpoint(2050, this.canvas.height-721, 400,310, 'gold', Images.checkpoint)  
+            //new Platform(1850, canvasHeight-550, 800, 32, 'green', Images.tile),
         ];
         for(const c of checkpoints)
         {
