@@ -15,7 +15,7 @@ class Enemy extends GameObject
         this.moveLimit = moveLimit;
         this.amountMoved = 0;
         this.direction = -1;
-        this.radius = 1000;
+        this.radius = 200;
         this.coolDownTime = 1;
         this.coolDownElapsed = 0;
         this.healthBar=null;

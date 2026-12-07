@@ -268,7 +268,7 @@ class Player extends GameObject
         {
             if(physics.isColliding(e.getComponent(Physics)))
             {
-                this.die();
+                this.hit();
             }
             
             if(this.isAttacking && !this.hasHit)
@@ -293,7 +293,7 @@ class Player extends GameObject
         }
         
         //win condition
-        if(this.score == 6 && this.x >=4790)
+        if(this.score >=1 && this.x >=4790)
         {
             this.game.stop();
             new Win(this.game.canvas.id).start();

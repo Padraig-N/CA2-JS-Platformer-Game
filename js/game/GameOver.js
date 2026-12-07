@@ -11,9 +11,7 @@ class GameOver extends Game
         this.addGameObject(restart);
         this.camera.target = restart;
         this.background=Images.menu;
-        
-        //Canvas width: 1315
-        //Canvas height: 895
+       
 
 
     }
@@ -25,7 +23,6 @@ class GameOver extends Game
         this.ctx.fillStyle = "red";
         this.ctx.font = " 80px Courier New";
         this.ctx.textAlign = "center";
-        
         this.ctx.fillText("Mission Failed",this.canvas.width/2,200);
         
         //text underneath
