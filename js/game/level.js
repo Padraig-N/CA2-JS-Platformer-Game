@@ -89,8 +89,6 @@ class Level extends Game
         }
         
         let decorations = [
-            //new Decoration(4450, this.canvas.height-510, 200, 290, Decorations.chamber),
-           //new Decoration(4390, this.canvas.height-300, 50, 70, Decorations.pc),
             new Decoration(4850, this.canvas.height-580, 200, 290, Decorations.chamber),
             new Decoration(3700, this.canvas.height-800, 400, 90, Decorations.window2),
             new Decoration(4790, this.canvas.height-360, 50, 70, Decorations.pc),

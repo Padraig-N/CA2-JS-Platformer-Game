@@ -25,6 +25,27 @@
             <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Decorations/chamber.png</file>
             <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Decorations/chest.png</file>
             <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/engine/renderer.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/engine/confiner.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/menu.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/platform.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/Background.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Background/bg-1.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Background/window.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/projectile.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/healthBar.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/enemy.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/Button.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/GameOver.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/engine/ui.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/engine/physics.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/Win.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Ground/platform-float.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Decorations/window4.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Decorations/window5.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Decorations/window3.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/css/styles.css</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/enemy2.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/start.js</file>
         </group>
     </open-files>
 </project-private>

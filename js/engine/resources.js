@@ -61,7 +61,7 @@ Images.enemy2.src = './resources/images/enemy/enemy2.png';
 Images.enemyProjectile.src = './resources/images/enemy/laser.png';
 Images.collectible.src = "./resources/images/collectible/keycard.png";
 Images.powerUp.src = "./resources/images/powerUp/needle.png";
-Images.checkpoint.src = "./resources/images/Loli.png";
+Images.checkpoint.src = "./resources/images/Checkpoint/caution.png";
 Images.menu.src = "./resources/images/Menu/menu-background.png";
 
 //decorations

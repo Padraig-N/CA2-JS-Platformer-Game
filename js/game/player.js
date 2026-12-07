@@ -41,7 +41,7 @@ class Player extends GameObject
         this.addComponent(new Input());
         this.tag = "player";
         this.speed = 150;
-        this.bulletDamage=1;
+        this.bulletDamage=0.4;
         this.direction=-1;
         //mele attack variables
         this.isAttacking=false;
@@ -54,9 +54,7 @@ class Player extends GameObject
         //power up variables
         this.powerUpActive=false;
         this.powerUpTimer=0;
-        this.powerUpDuration=10;
-        this.originalSpeed=150;
-        this.originalBulletDamage=1;
+        this.powerUpDuration=17;
         
         this.isOnPlatform = false;
         this.isJumping = false;
@@ -80,7 +78,7 @@ class Player extends GameObject
             this.coolDownTimer = 0;
             let renderer = this.getComponent(Renderer);
             this.game.addGameObject( new Projectile(this.x + renderer.width/2,
-            this.y + renderer.height/2, {x:150*-this.direction,y:0}, Images.enemyProjectile, this,this.bulletDamage));
+            this.y + renderer.height/3, {x:150*-this.direction,y:0}, Images.enemyProjectile, this,this.bulletDamage));
             AudioFiles.shoot.play();
         }
     }
@@ -209,8 +207,8 @@ class Player extends GameObject
             //once it exceeds its time limit all attributes are reset
             if(this.powerUpTimer<=0)
             {
-                this.speed=this.originalSpeed;
-                this.bulletDamage=this.originalBulletDamage;
+                this.speed=150;
+                this.bulletDamage=0.4;
                 
                 this.powerUpAcive=false;
             }
