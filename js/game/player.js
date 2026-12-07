@@ -70,6 +70,7 @@ class Player extends GameObject
         this.score = 0;
         this.lastCheckpoint = {x:x, y:y};
         this.groundLevel = gl;
+        this.isDead=false;
         
     }
     fire()
@@ -121,7 +122,8 @@ class Player extends GameObject
     }
     die()
     {
-
+        if(this.isDead) return;
+        this.isDead=true;
         this.game.stop();
         new GameOver(this.game.canvas.id).start();   
     }

@@ -108,12 +108,14 @@ hide(event) {
     // Clear the entire canvas.
     this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
     
-    //draw background
-    /*if(Images.background.complete && Images.background.naturalWidth>0)
-    {
-        this.ctx.fillStyle = this.ctx.createPattern(Images.background,'repeat');
+    //background colour
+        this.ctx.fillStyle = '#474747';
         this.ctx.fillRect(0,0,this.canvas.width,this.canvas.height);
-    }*/
+        
+        if(this.background)
+        {
+            this.ctx.drawImage(this.background,0,0,this.canvas.width,this.canvas.height);
+        }
 
     // Save the current state of the canvas and the context.
     this.ctx.save();

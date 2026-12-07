@@ -4,6 +4,7 @@ const Images = {
   enemy: new Image(),
   enemy2: new Image(),
   background: new Image(),
+  menu: new Image(),
   window: new Image(),
   collectible: new Image(),
   powerUp: new Image(),
@@ -29,7 +30,8 @@ const Decorations = {
     door: new Image(),
     pc: new Image(),
     chest: new Image(),
-    locker: new Image()
+    locker: new Image(),
+    
     
   };
 
@@ -60,6 +62,7 @@ Images.enemyProjectile.src = './resources/images/enemy/laser.png';
 Images.collectible.src = "./resources/images/collectible/keycard.png";
 Images.powerUp.src = "./resources/images/powerUp/needle.png";
 Images.checkpoint.src = "./resources/images/Loli.png";
+Images.menu.src = "./resources/images/Menu/menu-background.png";
 
 //decorations
 Decorations.chamber.src = "./resources/images/Decorations/chamber.png";

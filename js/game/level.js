@@ -46,7 +46,7 @@ class Level extends Game
         }
         
         //this.player = new Player(10, canvasHeight-200, Images.player, canvasHeight);
-        this.player = new Player(3300, canvasHeight-400, Images.player, canvasHeight);
+        this.player = new Player(3200, canvasHeight-400, Images.player, canvasHeight);
         this.camera.target = this.player;
         this.camera.confiner= new Confiner(0, -650, 7000, canvasHeight+650);
         this.camera.minY=0;
