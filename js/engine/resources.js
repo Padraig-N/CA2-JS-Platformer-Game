@@ -56,7 +56,7 @@ Images.window.src = './resources/images/Background/window.png';
 // Set the source of the enemy image.
 Images.enemy.src = './resources/images/enemy/robot.png'; // Update the image path
 Images.enemy2.src = './resources/images/enemy/enemy2.png';
-Images.enemyProjectile.src = './resources/images/enemy/bullet.png';
+Images.enemyProjectile.src = './resources/images/enemy/laser.png';
 Images.collectible.src = "./resources/images/collectible/star.png";
 Images.powerUp.src = "./resources/images/powerUp/needle.png";
 Images.checkpoint.src = "./resources/images/Loli.png";
