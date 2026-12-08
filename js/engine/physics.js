@@ -47,7 +47,7 @@ class Physics extends Component {
   }
   
   //melee physics
-  getMeleBoundingBox(direction='right')
+  getMeleeBoundingBox(direction)
   {
      const [left, right, top, bottom] = this.getBoundingBox();
      
@@ -57,13 +57,17 @@ class Physics extends Component {
      {
          return[right,right+range,top,bottom];
      }
+     else
+     {
+         return[left-range,left,top,bottom];
+     }
      
-     return[left-range,left,top,bottom];
+     
   }
   
-  isMeleColliding(otherPhysics, direction = 'right')
+  isMeleeColliding(otherPhysics, direction)
   {
-     const [left, right, top, bottom] = this.getMeleBoundingBox(direction);
+     const [left, right, top, bottom] = this.getMeleeBoundingBox(direction);
      
      const[otherLeft,otherRight,otherTop,otherBottom]=otherPhysics.getBoundingBox();
      

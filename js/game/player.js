@@ -192,8 +192,7 @@ class Player extends GameObject
         {
             this.attack();  
         }
-        //controls how long melee will last
-        //times how long attack is occuring so full animation can play out
+        //controls how long melee attack will last
         if(this.isAttacking)
         {
             this.attackTime -= deltaTime;
@@ -203,7 +202,7 @@ class Player extends GameObject
                 this.isAttacking=false;
             }
         }
-        //melee attack cooldown
+        //decreases remaining time on cooldown timer
         if(this.attackCoolDown>0)
         {
             this.attackCoolDown-=deltaTime;
@@ -214,6 +213,7 @@ class Player extends GameObject
         {
             this.updateJump(deltaTime);
         }
+        
         //controls how long powerup is active for
         if(this.powerUpActive)
         {
@@ -253,6 +253,7 @@ class Player extends GameObject
             }
         }
         
+        //power up effects
         let powerUps = this.game.gameObjects.filter((obj) => obj.tag == "powerup");
         for(const p of powerUps)
         {
@@ -284,17 +285,17 @@ class Player extends GameObject
                 this.hit();
             }
             
+            //checking for melee attack collision with enemy
             if(this.isAttacking && !this.hasHit)
             {
-                if(physics.isMeleColliding(e.getComponent(Physics),this.facing))
+                if(physics.isMeleeColliding(e.getComponent(Physics),this.facing))
                 {
                     this.hasHit = true;
                     e.hit(2);
                 }
             }
-            
-            
         }
+        
         this.coolDownTimer += deltaTime;
         super.update(deltaTime);
         if(this.y > this.groundLevel)

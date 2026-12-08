@@ -46,8 +46,8 @@ class Level extends Game
             this.addGameObject(b);
         }
         
-        //this.player = new Player(10, canvasHeight-200, Images.player, canvasHeight);
-        this.player = new Player(1950, canvasHeight-400, Images.player, canvasHeight);
+        this.player = new Player(10, canvasHeight-200, Images.player, canvasHeight);
+        //this.player = new Player(1950, canvasHeight-400, Images.player, canvasHeight);
         this.camera.target = this.player;
         this.camera.confiner= new Confiner(0, -650, 7000, canvasHeight+650);
         this.camera.minY=0;
@@ -179,7 +179,7 @@ class Level extends Game
         this.addGameObject(playerHealthBar);
         this.player.setHealthBar(playerHealthBar);
         this.addGameObject(this.player);
-        this.playerUI = new PlayerUI(this.canvas.width-250,10);
+        this.playerUI = new PlayerUI(this.canvas.width-350,10);
         this.addGameObject(this.playerUI);
         this.addGameObject(new Button(this.canvas.width/2-50, 10, 100, 30,'blue','Pause'))
         

@@ -3,7 +3,7 @@ import Physics from "../engine/physics.js"
 import Renderer from "../engine/renderer.js"
 class Projectile extends GameObject
 {
-    constructor(x, y, velocity, img, src,damage=1)
+    constructor(x, y, velocity, img, src,damage)
     {
         super(x,y);
         this.addComponent(new Physics(velocity, {x:0, y:0}, {x:0, y:0}));

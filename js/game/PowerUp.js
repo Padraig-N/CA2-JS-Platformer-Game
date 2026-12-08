@@ -28,12 +28,6 @@ class PowerUp extends GameObject
         {
             this.direction *=-1;
         }
-        
-        if(this.elapsedTime > this.directionTime)
-        {
-            physics.velocity.y *=-1;
-            this.elapsedTime = 0;
-        }  
         super.update(deltaTime);
     }
  

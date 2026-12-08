@@ -27,13 +27,7 @@ class Collectible extends GameObject
         if(renderer.width == 0 || renderer.width == this.originalWidth)
         {
             this.direction *=-1;
-        }
-        
-        if(this.elapsedTime > this.directionTime)
-        {
-            physics.velocity.y *=-1;
-            this.elapsedTime = 0;
-        }  
+        } 
         super.update(deltaTime);
     }
  
