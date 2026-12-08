@@ -33,29 +33,14 @@ class Player extends GameObject
         this.animator.setAnimation("idle");
         this.renderer = this.animator;
         
-        
-        
-        
-        
         this.addComponent(new Physics({x:0, y:0}, {x:0, y:0}));
         this.addComponent(new Input());
+        
+        //player variables
         this.tag = "player";
         this.speed = 150;
         this.bulletDamage=0.4;
         this.direction=-1;
-        //mele attack variables
-        this.isAttacking=false;
-        this.attackTime=0;
-        this.attackDuration=0.5;
-        this.facing='right';
-        this.hasHit=false;
-        this.attackCoolDown=0;
-        this.attackCoolDownValue=1.5;
-        //power up variables
-        this.powerUpActive=false;
-        this.powerUpTimer=0;
-        this.powerUpDuration=17;
-        
         this.isOnPlatform = false;
         this.isJumping = false;
         this.jumpForce = 270;
@@ -69,7 +54,22 @@ class Player extends GameObject
         this.lastCheckpoint = {x:x, y:y};
         this.groundLevel = gl;
         this.isDead=false;
+
+        //melee attack variables
+        this.isAttacking=false;
+        this.attackTime=0;
+        this.attackDuration=0.5;
+        this.facing='right';
+        this.hasHit=false;
+        this.attackCoolDown=0;
+        this.attackCoolDownValue=1.5;
         
+        //power up variables
+        this.powerUpActive=false;
+        this.powerUpTimer=0;
+        this.powerUpDuration=17;
+        
+
     }
     fire()
     {
@@ -82,6 +82,7 @@ class Player extends GameObject
             AudioFiles.shoot.play();
         }
     }
+    // melee attack 
     attack()
     {
         if(this.isAttacking || this.attackCoolDown > 0)
@@ -124,6 +125,7 @@ class Player extends GameObject
         this.isDead=true;
         this.game.stop();
         new GameOver(this.game.canvas.id).start();   
+        AudioFiles.music.pause();
     }
     update(deltaTime)
     {
@@ -139,6 +141,10 @@ class Player extends GameObject
             if(!this.isAttacking && !this.isJumping)
             {
                 this.animator.setAnimation("walk");
+                if(this.isOnPlatform)
+                {
+                    AudioFiles.footstep.play();
+                }
             }
             
         }
@@ -151,7 +157,13 @@ class Player extends GameObject
             if(!this.isAttacking && !this.isJumping)
             {
                 this.animator.setAnimation("walk");
+                if(this.isOnPlatform)
+                {
+                    AudioFiles.footstep.play();
+                }
+                
             }
+            
             
         }
         else
@@ -175,10 +187,12 @@ class Player extends GameObject
         {
             this.fire();
         }
+        //plays melee animation
         if(input.isKeyDown('KeyF'))
         {
             this.attack();  
         }
+        //controls how long melee will last
         //times how long attack is occuring so full animation can play out
         if(this.isAttacking)
         {
@@ -189,7 +203,7 @@ class Player extends GameObject
                 this.isAttacking=false;
             }
         }
-        //attack cooldown
+        //melee attack cooldown
         if(this.attackCoolDown>0)
         {
             this.attackCoolDown-=deltaTime;
@@ -244,6 +258,7 @@ class Player extends GameObject
         {
             if(physics.isColliding(p.getComponent(Physics)))
             {
+                AudioFiles.powerup.play();
                 this.speed += 80;
                 this.bulletDamage+=1;
                 this.powerUpActive=true;
@@ -261,7 +276,7 @@ class Player extends GameObject
             }
         }
         
-         let enemies = this.game.gameObjects.filter((obj)=> obj.tag == "enemy");
+        let enemies = this.game.gameObjects.filter((obj)=> obj.tag == "enemy");
         for(const e of enemies)
         {
             if(physics.isColliding(e.getComponent(Physics)))
@@ -273,7 +288,6 @@ class Player extends GameObject
             {
                 if(physics.isMeleColliding(e.getComponent(Physics),this.facing))
                 {
-                    console.log("enemy hit");
                     this.hasHit = true;
                     e.hit(2);
                 }
@@ -295,6 +309,7 @@ class Player extends GameObject
         {
             this.game.stop();
             new Win(this.game.canvas.id).start();
+            AudioFiles.music.pause();
         }
     }
     

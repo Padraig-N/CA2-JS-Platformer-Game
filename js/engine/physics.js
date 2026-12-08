@@ -46,7 +46,7 @@ class Physics extends Component {
     return [left, right, top, bottom];
   }
   
-  
+  //melee physics
   getMeleBoundingBox(direction='right')
   {
      const [left, right, top, bottom] = this.getBoundingBox();

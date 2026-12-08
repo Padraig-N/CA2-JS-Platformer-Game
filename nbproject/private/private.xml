@@ -46,6 +46,11 @@
             <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/css/styles.css</file>
             <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/game/enemy2.js</file>
             <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/js/start.js</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/enemy/laser.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/platform-float.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Checkpoint/caution.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Decorations/pc.png</file>
+            <file>file:/C:/xampp/htdocs/CA2-JS-Platformer-Game/resources/images/Decorations/locker.png</file>
         </group>
     </open-files>
 </project-private>

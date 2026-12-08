@@ -39,7 +39,9 @@ const Decorations = {
 const AudioFiles = {
   shoot: new Audio('./resources/Audio/laser.mp3'), // The file path of the jump sound.
   collect: new Audio('./resources/audio/pickup.mp3'), // The file path of the collect sound.
-  // Add more audio file paths as needed
+  music: new Audio('./resources/audio/lab.mp3'),
+  powerup: new Audio('./resources/audio/powerup.mp3'),
+  footstep: new Audio('./resources/audio/footstep.mp3'),
 };
 
 // Set the source of the player image.

@@ -9,10 +9,11 @@ import Collectible from "./collectible.js"
 import PowerUp from "./PowerUp.js"
 import HealthBar from "./healthBar.js"
 import PlayerUI from "./PlayerUI.js"
-import {Images,Decorations} from "../engine/resources.js"
+import {Images,Decorations, AudioFiles} from "../engine/resources.js"
 import Decoration from "./Decorations.js";
 import Button from "./Button.js";
 import Checkpoint from "./Checkpoint.js";
+
 
 class Level extends Game
 {
@@ -145,7 +146,6 @@ class Level extends Game
         
          let checkpoints = [
             new Checkpoint(2050, this.canvas.height-721, 400,310, 'gold', Images.checkpoint)  
-            //new Platform(1850, canvasHeight-550, 800, 32, 'green', Images.tile),
         ];
         for(const c of checkpoints)
         {
@@ -154,9 +154,9 @@ class Level extends Game
         }
         
         let enemies = [
-            //new Enemy(300, canvasHeight-120, 48, 64, 'red', Images.enemy, 100),
-            //new Enemy(660, canvasHeight-90, 48, 64, 'red', Images.enemy, 100),
-            //new Enemy2(1880, canvasHeight-660, 48, 64, 'red', Images.enemy2, 100),
+            new Enemy(300, canvasHeight-120, 48, 64, 'red', Images.enemy, 100),
+            new Enemy(660, canvasHeight-90, 48, 64, 'red', Images.enemy, 100),
+            new Enemy2(1880, canvasHeight-660, 48, 64, 'red', Images.enemy2, 100),
             new Enemy2(760, canvasHeight-400, 48, 64, 'red', Images.enemy2, 100),
             new Enemy2(2750, canvasHeight-820, 48, 64, 'red', Images.enemy2, 100),
             new Enemy(3200, canvasHeight-820, 48, 64, 'red', Images.enemy, 100),
@@ -182,6 +182,9 @@ class Level extends Game
         this.playerUI = new PlayerUI(this.canvas.width-250,10);
         this.addGameObject(this.playerUI);
         this.addGameObject(new Button(this.canvas.width/2-50, 10, 100, 30,'blue','Pause'))
+        
+        AudioFiles.music.loop=true;
+        AudioFiles.music.play();
     }
 }
 

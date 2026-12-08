@@ -1,7 +1,7 @@
 import GameObject from "../engine/gameObject.js"
 import Renderer from "../engine/renderer.js"
 import Physics from "../engine/physics.js"
-import {Images} from "../engine/resources.js"
+import {Images, AudioFiles} from "../engine/resources.js"
 import Projectile from "./projectile.js"
 import HealthBar from "./healthBar.js"
 import Animator from "../engine/Animator.js"
@@ -27,7 +27,7 @@ class Enemy2 extends GameObject
         this.moveLimit = moveLimit;
         this.amountMoved = 0;
         this.direction = -1;
-        this.radius = 200;
+        this.radius = 300;
         this.coolDownTime = 1;
         this.coolDownElapsed = 0;
         this.healthBar=null;
@@ -84,15 +84,20 @@ class Enemy2 extends GameObject
     fire(xDiff)
     {
         this.coolDownElapsed = this.coolDownTime;
+        
         if(xDiff < 0 && this.direction == 1)
         {
             this.game.addGameObject(new Projectile(this.x, this.y+20,{x:-150, y:0}, 
             Images.enemyProjectile, this));
+            AudioFiles.shoot.play();
+            
         }
         else if(xDiff > 0 && this.direction==-1)
         {
             this.game.addGameObject(new Projectile(this.x, this.y+20,{x:150, y:0}, 
             Images.enemyProjectile, this));
+            AudioFiles.shoot.play();
+            
         }
     }
 }
