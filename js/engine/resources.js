@@ -42,6 +42,7 @@ const AudioFiles = {
   music: new Audio('./resources/audio/lab.mp3'),
   powerup: new Audio('./resources/audio/powerup.mp3'),
   footstep: new Audio('./resources/audio/footstep.mp3'),
+  denied: new Audio('./resources/audio/denied.mp3'),
 };
 
 // Set the source of the player image.

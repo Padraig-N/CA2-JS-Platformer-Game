@@ -189,7 +189,7 @@ class Player extends GameObject
         {
             this.attack();  
         }
-        //controls how long melee attack will last
+        //decreases attack time from duration 0.5 to 0
         if(this.isAttacking)
         {
             this.attackTime -= deltaTime;
@@ -199,7 +199,7 @@ class Player extends GameObject
                 this.isAttacking=false;
             }
         }
-        //decreases remaining time on cooldown timer
+        //decreases remaining time on cooldown timer until is 0
         if(this.attackCoolDown>0)
         {
             this.attackCoolDown-=deltaTime;
@@ -303,11 +303,16 @@ class Player extends GameObject
         }
         
         //win condition
-        if(this.score >=1 && this.x >=4790)
+        if(this.score ===6 && this.x >=4790)
         {
             this.game.stop();
             new Win(this.game.canvas.id).start();
             AudioFiles.music.pause();
+        }
+        //plays access denied sound effect if insufficient number of cards
+        else if(this.score !==6 && this.x >=4790)
+        {
+            AudioFiles.denied.play();
         }
     }
     

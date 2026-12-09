@@ -46,7 +46,7 @@ class Physics extends Component {
     return [left, right, top, bottom];
   }
   
-  //melee physics
+  //defining mele bounding box
   getMeleeBoundingBox(direction)
   {
      const [left, right, top, bottom] = this.getBoundingBox();
@@ -65,6 +65,7 @@ class Physics extends Component {
      
   }
   
+  //checking if melee bounding box overlaps enemy bounding box
   isMeleeColliding(otherPhysics, direction)
   {
      const [left, right, top, bottom] = this.getMeleeBoundingBox(direction);

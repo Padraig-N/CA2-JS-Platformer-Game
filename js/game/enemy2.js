@@ -28,7 +28,7 @@ class Enemy2 extends GameObject
         this.amountMoved = 0;
         this.direction = -1;
         this.radius = 250;
-        this.coolDownTime = 1;
+        this.coolDownTime = 2;
         this.coolDownElapsed = 0;
         this.healthBar=null;
         this.health = 3;
