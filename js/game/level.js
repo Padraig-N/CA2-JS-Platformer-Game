@@ -13,6 +13,7 @@ import {Images,Decorations, AudioFiles} from "../engine/resources.js"
 import Decoration from "./Decorations.js";
 import Button from "./Button.js";
 import Checkpoint from "./Checkpoint.js";
+import MovingPlatform from "./MovingPlatform.js"
 
 
 class Level extends Game
@@ -46,8 +47,8 @@ class Level extends Game
             this.addGameObject(b);
         }
         
-        this.player = new Player(10, canvasHeight-200, Images.player, canvasHeight);
-        //this.player = new Player(1950, canvasHeight-400, Images.player, canvasHeight);
+        //this.player = new Player(10, canvasHeight-200, Images.player, canvasHeight);
+        this.player = new Player(1950, canvasHeight-600, Images.player, canvasHeight);
         this.camera.target = this.player;
         this.camera.confiner= new Confiner(0, -650, 7000, canvasHeight+650);
         this.camera.minY=0;
@@ -65,7 +66,7 @@ class Level extends Game
             new Platform(1700, canvasHeight-500, 150, 32, 'green', Images.platform,false),
             new Platform(1500, canvasHeight-170, 150, 32, 'green', Images.platform,false),
             new Platform(1500, canvasHeight-400, 150, 32, 'green', Images.platform,false),
-            new Platform(2300, canvasHeight-700, 150, 32, 'green', Images.platform,false),
+            new MovingPlatform(2300, canvasHeight-600, 150, 32, 'green', Images.platform),
             //
             new Platform(1850, canvasHeight-550, 800, 32, 'green', Images.tile),
             //pillars
@@ -155,8 +156,7 @@ class Level extends Game
         
         let enemies = [
             new Enemy(300, canvasHeight-120, 48, 64, 'red', Images.enemy, 100),
-            new Enemy(660, canvasHeight-90, 48, 64, 'red', Images.enemy, 100),
-            new Enemy2(1880, canvasHeight-660, 48, 64, 'red', Images.enemy2, 100),
+            //new Enemy2(1880, canvasHeight-660, 48, 64, 'red', Images.enemy2, 100),
             new Enemy2(760, canvasHeight-400, 48, 64, 'red', Images.enemy2, 100),
             new Enemy2(2750, canvasHeight-820, 48, 64, 'red', Images.enemy2, 100),
             new Enemy(3200, canvasHeight-820, 48, 64, 'red', Images.enemy, 100),
