@@ -21,7 +21,7 @@ class Menu extends Game
         this.ctx.font = "bold 100px Arial";
         this.ctx.textAlign = "center";
         this.ctx.fillText("Cyber/:",this.canvas.width/2-20,190);
-        this.ctx.fillText("Refactor",this.canvas.width/2+60,300);
+        this.ctx.fillText("State",this.canvas.width/2,300);
     }
 }
 

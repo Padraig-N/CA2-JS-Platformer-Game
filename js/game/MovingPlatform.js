@@ -20,8 +20,10 @@ class MovingPlatform extends GameObject
     
     update(deltaTime)
     {
+        //y coordinate updated based on direction,speed and time since previous frame
         this.y += this.direction*this.speed*deltaTime;
         
+        //checks whether it has reached it upper or lower limits
         if(this.y <= this.end)
         {
             this.y = this.end;

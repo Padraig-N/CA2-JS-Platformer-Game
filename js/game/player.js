@@ -15,10 +15,7 @@ class Player extends GameObject
     constructor(x, y, img, gl)
     {
         super(x,y);
-        //this.renderer = new Renderer('blue', 35,50, img);
-        //this.addComponent(this.renderer);
-        
-        
+
         this.animator = new Animator('blue', 35, 50);
         this.addComponent(this.animator);
       
